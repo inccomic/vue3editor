@@ -1,0 +1,12 @@
+.vue3editor {
+    .config {
+
+        input[type="color" i]::-webkit-color-swatch-wrapper {
+            padding: 0;
+        }
+
+        input[type="color" i]::-webkit-color-swatch {
+            border-radius: 50%;
+        }
+    }
+}
